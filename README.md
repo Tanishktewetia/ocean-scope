@@ -12,6 +12,8 @@
   <img src="https://img.shields.io/badge/backend-FastAPI-009688" alt="FastAPI">
 </p>
 
+**Live demo:** [oceanscope-eight.vercel.app](https://oceanscope-eight.vercel.app)
+
 OceanScope is the implementation for **SIH Problem Statement 26067**. It combines Copernicus Marine model volumes with Argo/BGC-Argo observations, model comparison, scientist uploads, and OGC delivery in a single interactive application.
 
 > **Data integrity first:** rendered scientific values come from real model, observation, bathymetry, satellite, or user-uploaded data. Glider and CTD demonstration points are labelled as sample data and are never presented as live observations.
