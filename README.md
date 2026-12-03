@@ -6,8 +6,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tanishktewetia/incois-ocean-3d-viz/actions"><img src="https://img.shields.io/github/actions/workflow/status/Tanishktewetia/incois-ocean-3d-viz/ci.yml?branch=main&label=build" alt="Build status"></a>
-  <a href="https://github.com/Tanishktewetia/incois-ocean-3d-viz"><img src="https://img.shields.io/github/last-commit/Tanishktewetia/incois-ocean-3d-viz" alt="Last commit"></a>
+  <a href="https://github.com/Tanishktewetia/ocean-scope/actions"><img src="https://img.shields.io/github/actions/workflow/status/Tanishktewetia/ocean-scope/ci.yml?branch=main&label=build" alt="Build status"></a>
+  <a href="https://github.com/Tanishktewetia/ocean-scope"><img src="https://img.shields.io/github/last-commit/Tanishktewetia/ocean-scope" alt="Last commit"></a>
   <img src="https://img.shields.io/badge/frontend-React%2019%20%7C%20Vite-61dafb" alt="React and Vite">
   <img src="https://img.shields.io/badge/backend-FastAPI-009688" alt="FastAPI">
 </p>
@@ -74,8 +74,8 @@ The cached NetCDF and Argo files are intentionally excluded from Git because of 
 - The demo NetCDF and Argo files described in [`ARCHITECTURE.md`](ARCHITECTURE.md)
 
 ```powershell
-git clone https://github.com/Tanishktewetia/incois-ocean-3d-viz.git
-cd incois-ocean-3d-viz
+git clone https://github.com/Tanishktewetia/ocean-scope.git
+cd ocean-scope
 
 python -m venv backend/.venv
 backend/.venv/Scripts/python.exe -m pip install -r backend/requirements.txt
