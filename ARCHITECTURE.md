@@ -8,7 +8,7 @@
 
 ## 0. Git Setup
 
-- Remote: `https://github.com/Tanishktewetia/incois-ocean-3d-viz.git`
+- Remote: `https://github.com/Tanishktewetia/ocean-scope.git`
 - Branch: `main`
 - Identity for commits: username `Tanishktewetia`, email `tanishktewetia@gmail.com`
 - **Push after every phase:**
@@ -19,7 +19,7 @@
   ```
   (First push only, if remote isn't set yet:)
   ```
-  git remote add origin https://github.com/Tanishktewetia/incois-ocean-3d-viz.git
+  git remote add origin https://github.com/Tanishktewetia/ocean-scope.git
   git branch -M main
   git push -u origin main
   ```
